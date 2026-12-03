@@ -643,7 +643,27 @@ main#contenido > .legal {
   color: var(--primary-pressed);
 }
 
+.legal details {
+  margin: 0 0 var(--space-3);
+  border-bottom: 1px solid var(--border);
+}
+
+.legal summary {
+  display: flex;
+  align-items: center;
+  min-height: var(--tap);
+  padding-block: var(--space-2);
+  color: var(--ink);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.legal details p {
+  margin: var(--space-2) 0 var(--space-4);
+}
+
 .legal a:focus-visible,
+.legal summary:focus-visible,
 .footer-links a:focus-visible,
 .not-found a:focus-visible {
   outline: 3px solid var(--primary);
