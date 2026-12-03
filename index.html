@@ -5,8 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#faf6f0" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1c1715" media="(prefers-color-scheme: dark)">
-  <title>VAIVÉN — Las cosas van y vienen</title>
-  <meta name="description" content="Comparte, presta y encuentra objetos con personas de tu comunidad. Las cosas van y vienen.">
+  <title>VAIVÉN | Comparte, presta y encuentra objetos cerca de ti</title>
+  <meta name="description" content="VAIVÉN conecta personas para compartir, prestar y encontrar objetos y herramientas de uso cotidiano de forma fácil y colaborativa.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="VAIVÉN">
+  <meta name="application-name" content="VAIVÉN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VAIVÉN | Comparte, presta y encuentra objetos">
+  <meta name="twitter:description" content="Comparte, presta y encuentra objetos de uso cotidiano con personas de tu comunidad.">
+  <meta name="twitter:image" content="https://vaivenapplication-landing-page.onrender.com/assets/img/og-image.png">
   <link rel="canonical" href="https://vaivenapplication-landing-page.onrender.com/">
   <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
@@ -16,6 +23,8 @@
   <meta property="og:url" content="https://vaivenapplication-landing-page.onrender.com/">
   <meta property="og:image" content="https://vaivenapplication-landing-page.onrender.com/assets/img/og-image.png">
   <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="VAIVÉN">
+  <meta property="og:image:alt" content="VAIVÉN, plataforma para compartir y encontrar objetos en comunidad">
   <script src="/assets/js/theme.js"></script>
   <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/styles.css">
@@ -23,13 +32,35 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "MobileApplication",
-      "name": "VAIVÉN",
-      "applicationCategory": "LifestyleApplication",
-      "operatingSystem": "Android",
-      "inLanguage": "es-MX",
-      "url": "https://vaivenapplication-landing-page.onrender.com/",
-      "description": "VAIVÉN conecta a personas para compartir, prestar y encontrar objetos de uso cotidiano."
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://vaivenapplication-landing-page.onrender.com/#organization",
+          "name": "VAIVÉN",
+          "url": "https://vaivenapplication-landing-page.onrender.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://vaivenapplication-landing-page.onrender.com/assets/img/logo.webp"
+          },
+          "sameAs": [
+            "https://www.instagram.com/vaiven2026/",
+            "https://x.com/VAIVENAPP",
+            "https://www.youtube.com/@VeivenApp",
+            "https://www.tiktok.com/@vaiven10"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://vaivenapplication-landing-page.onrender.com/#website",
+          "url": "https://vaivenapplication-landing-page.onrender.com/",
+          "name": "VAIVÉN",
+          "description": "Plataforma para compartir, prestar y encontrar objetos de uso cotidiano con personas de la comunidad.",
+          "inLanguage": "es-MX",
+          "publisher": {
+            "@id": "https://vaivenapplication-landing-page.onrender.com/#organization"
+          }
+        }
+      ]
     }
   </script>
 </head>
@@ -49,11 +80,11 @@
 
     <section class="hero-copy" aria-labelledby="hero-title">
       <p class="eyebrow">Una comunidad que comparte</p>
-      <h1 id="hero-title">Las cosas <span>van y vienen.</span></h1>
+      <h1 id="hero-title">Comparte y encuentra objetos. <span>Las cosas van y vienen.</span></h1>
       <p class="description">
-        Lo que hoy necesitas, alguien más puede compartirlo.
-        Presta, encuentra y dale una nueva vida a los objetos
-        con las personas de tu comunidad.
+        Lo que hoy necesitas, alguien más puede compartirlo. Con VAIVÉN,
+        conecta con personas de tu comunidad para prestar, compartir y
+        encontrar objetos de uso cotidiano, herramientas y artículos.
       </p>
 
       <p class="store" data-play-link>
@@ -75,6 +106,7 @@
         <li><span class="social-link" data-social="tiktok" data-name="TikTok"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="/assets/img/social.svg#tiktok"/></svg><span class="sr-only">TikTok, próximamente</span></span></li>
       </ul>
     </section>
+    
   </main>
 
   <footer class="site-footer">
