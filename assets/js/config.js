@@ -4,7 +4,7 @@ export const SITE = {
   name: "VAIVÉN",
   url: "https://vaivenapplication-landing-page.onrender.com",
   tagManagerId: "GTM-NSQNXS47",
-  playUrl: "",
+  playUrl: "https://play.google.com/store/apps/details?id=mx.vaiven.app",
   supportEmail: "vaivenedeltrabajo@gmail.com",
   legalUpdated: "26 de noviembre de 2026",
   // Perfiles de VAIVÉN. Vacío = el ícono se muestra sin enlace. Solo https y el dominio de cada red.
