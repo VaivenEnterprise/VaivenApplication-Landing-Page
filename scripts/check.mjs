@@ -13,6 +13,7 @@ const SITE_URL = "https://vaivenapplication-landing-page.onrender.com";
 
 const PAGES = [
   { file: "index.html", url: "/" },
+  { file: "como-funciona/index.html", url: "/como-funciona/" },
   { file: "privacidad/index.html", url: "/privacidad/" },
   { file: "terminos/index.html", url: "/terminos/" },
   { file: "eliminar-cuenta/index.html", url: "/eliminar-cuenta/" },

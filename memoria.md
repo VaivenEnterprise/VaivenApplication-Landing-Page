@@ -293,3 +293,18 @@ Veredicto actualizado de conformidad (sobre el de esta misma fecha): Art. V.4 ah
 - `x.com` con `https` ya está aceptado por `SOCIAL_HOSTS` en `assets/js/site.js` y por `scripts/check.mjs`; no hicieron falta cambios de validación.
 - `node scripts/check.mjs`: verde — «redes sociales: 5 íconos y URLs de config.js válidas». El ícono de X pasa a ser enlace con `target="_blank"` y `rel="noopener noreferrer"`.
 - No se marcó T016 ni se editó `tasks.md`: la casilla la marca la persona dueña (Art. XI.1). Queda pendiente en esa tarea confirmar que el enlace compartido de Facebook abre el perfil oficial.
+
+## Página «Cómo funciona» y contenido indexable — 2026-12-03 [dev-web]
+
+| ID | Fecha | Decisión | Fundamento |
+|---|---|---|---|
+| D-031 | 2026-12-03 | El contenido descriptivo largo (qué es VAIVÉN, qué puedes compartir, cómo empezar y preguntas frecuentes) se publica en una **página propia** (`/como-funciona/`) y no dentro de la portada. La portada sigue siendo de una sola pantalla. | Pedido de la persona responsable (contenido que ayude a que Google encuentre el sitio); Art. VIII.7 y Art. IV.1 |
+
+- **Spec nueva:** `specs/003-pagina-como-funciona/` (spec, plan y 5 tareas). No se tocó `constitution.md`.
+- **Archivos:** `como-funciona/index.html` (nuevo); enlace «Cómo funciona» en el pie de `index.html`, `404.html`, `privacidad/`, `terminos/`, `eliminar-cuenta/` y `docs/plantilla.html`; `sitemap.xml` pasa a 5 URL; `scripts/check.mjs` valida la página nueva; `assets/css/styles.css` agrega `.legal details/summary` (0.6 KB) para las preguntas desplegables. Sin JS nuevo y sin CSS nuevo aparte.
+- **Metadatos y datos estructurados:** `title` y `description` propios (≤ 155), `canonical` y `og:url` de `/como-funciona/`, `robots` indexable y JSON-LD `WebPage` + `FAQPage` con las 5 preguntas visibles en la página.
+- **Contenido:** solo lo que ya afirman la app y las páginas legales; sin chat, reservas ni pagos propios (D-026 y Art. VI.4). El enlace de Play usa `data-play-link`, así que se activa solo cuando `SITE.playUrl` es válido.
+- **Verificación:** `node scripts/check.mjs` verde (5 URL en el mapa, 7 imágenes, CSS 25 KB, JS 9 KB).
+- **Hallazgo — defecto preexistente, ajeno a esta spec:** la portada **ya se desplaza** en `main` y en `develop`. Medido en Chrome real (CDP) el 2026-12-03: sitio publicado a 1280×720 → 835 px de alto (+115), 1024×600 → 771 (+171), 360×640 → 760 (+160) y 320×568 → 758 (+190). Sí caben 390×844, 414×896, 768×1024 y 1920×1080. Lo introdujo `fc32d37` («implementacion de mejoras SEO y optimizacion para Google») al alargar el `h1` a «Presta, renta y encuentra objetos. Las cosas van y vienen.» (308 px de alto a 56 px). El enlace nuevo del pie suma 26–27 px solo cuando el pie pasa a dos líneas. **No se corrigió aquí:** requiere decisión de contenido (acortar el `h1`) o enmendar el Art. VIII.7. L003-T005 queda abierta con esos datos.
+- **CSS muerto detectado:** `fc32d37` agregó a `styles.css` un bloque `.seo-intro` que ninguna página usa (el bloque visible nunca se aplicó). No se retiró para no mezclar cambios ajenos; conviene borrarlo al tocar esa hoja.
+- **Pendiente de la persona:** abrir y fusionar el PR de `fix/SPEC-02-T006` (metadatos SEO de la portada + esta página); después desplegar y, en Search Console, enviar `sitemap.xml` e inspeccionar `/` y `/como-funciona/` para pedir indexación. La indexación depende de Google y tarda días o semanas.
