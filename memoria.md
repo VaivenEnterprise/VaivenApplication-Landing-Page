@@ -283,3 +283,13 @@ Veredicto actualizado de conformidad (sobre el de esta misma fecha): Art. V.4 ah
 - GTM: `GTM-NSQNXS47`; GA4: `G-BFYRHQWCTC`; flujo `VAIVEN Landing Page` (ID `16363483394`).
 - GTM se carga solo tras aceptar analítica. El consentimiento se guarda en `localStorage`; no se carga el contenedor al rechazar.
 - Pendiente: confirmar que el enlace de Facebook abre el perfil correcto; configurar la etiqueta de Google y el evento `social_click` dentro de GTM; revisar legalmente el aviso de privacidad y aprobar la enmienda 1.5.0 antes de fusionar y desplegar.
+
+## Enlace de X — 2026-12-03 [dev-web · L002-T016 (avance)]
+
+| ID | Fecha | Decisión | Fundamento |
+|---|---|---|---|
+| D-030 | 2026-12-03 | Perfil de X de VAIVÉN: `https://x.com/VAIVENAPP`, configurado en `SITE.social.x`. Se completa así el quinto perfil social; X deja de mostrarse sin enlace. | Aportado por la persona responsable; T016; Art. IV.3, V.3, VII.3 |
+
+- `x.com` con `https` ya está aceptado por `SOCIAL_HOSTS` en `assets/js/site.js` y por `scripts/check.mjs`; no hicieron falta cambios de validación.
+- `node scripts/check.mjs`: verde — «redes sociales: 5 íconos y URLs de config.js válidas». El ícono de X pasa a ser enlace con `target="_blank"` y `rel="noopener noreferrer"`.
+- No se marcó T016 ni se editó `tasks.md`: la casilla la marca la persona dueña (Art. XI.1). Queda pendiente en esa tarea confirmar que el enlace compartido de Facebook abre el perfil oficial.
