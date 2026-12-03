@@ -1053,3 +1053,38 @@ main#contenido > .not-found {
 
 .consent-preferences { min-height: var(--tap); padding: 10px 16px; color: var(--on-primary); background: var(--primary); border: 1px solid var(--primary); border-radius: var(--radius-pill); font: inherit; font-weight: 700; cursor: pointer; }
 .consent-preferences:focus-visible { outline: 3px solid var(--primary-text); outline-offset: 3px; }
+
+
+/* ───────── Contenido descriptivo para visitantes y buscadores ───────── */
+.seo-intro {
+  padding: clamp(40px, 7vw, 80px) var(--edge);
+  background: var(--bg);
+  color: var(--ink);
+}
+.seo-intro-inner {
+  width: min(100%, 760px);
+  margin-inline: auto;
+}
+.seo-intro h2 {
+  margin: 0 0 var(--space-4);
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  line-height: 1.2;
+  letter-spacing: -.02em;
+}
+.seo-intro h3 {
+  margin: var(--space-6) 0 var(--space-3);
+  font-size: 1.15rem;
+}
+.seo-intro p,
+.seo-intro li {
+  color: var(--muted);
+  line-height: 1.75;
+}
+.seo-intro ul {
+  display: grid;
+  gap: var(--space-2);
+  padding-left: 1.25rem;
+}
+.seo-intro strong {
+  color: var(--ink);
+}
