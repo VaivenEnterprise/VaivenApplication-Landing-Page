@@ -11,7 +11,7 @@ export const SITE = {
   social: {
     facebook: "https://www.facebook.com/share/1GSDMA1Fzn/",
     instagram: "https://www.instagram.com/vaiven2026/",
-    x: "",
+    x: "https://x.com/VAIVENAPP",
     youtube: "https://www.youtube.com/@VeivenApp",
     tiktok: "https://www.tiktok.com/@vaiven10",
   },
